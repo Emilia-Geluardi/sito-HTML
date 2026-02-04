@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Brawler&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+            font-family: 'Brawler', serif;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        /* Titolo */
+        .header {
+            text-align: center;
+            font-family: 'Bungee', cursive;
+            font-size: clamp(24px, 5vw, 48px);
+            line-height: 1.2;
+        }
+        .red { color: #D23E3E; }
+        .blue { color: #7490FF; }
+
+        /* Sezioni di contenuto */
+        .section {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap; /* Permette il salto riga su mobile */
+        }
+
+        .section-reverse {
+            flex-direction: row-reverse;
+        }
+
+        .text-block {
+            flex: 1;
+            min-width: 300px; /* Impedisce al testo di diventare troppo stretto */
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .image-placeholder {
+            background: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #ddd;
+            max-width: 100%;
+        }
+
+        /* Adattamenti Mobile */
+        @media (max-width: 768px) {
+            .section, .section-reverse {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .container {
+                padding: 20px;
+            }
+
+            .image-placeholder {
+                width: 100% !important;
+                height: auto !important;
+                aspect-ratio: 1 / 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <span class="red">Più</span> <span class="blue">libri,</span> 
+        <span class="red">meno</span> lettori
+    </div>
+
+    <div class="section">
+        <img src="img/1.png" alt="Grafico" class="image-placeholder" style="width: 268px; height: 268px;">
+        <div class="text-block">
+            Nonostante l’Italia sia uno dei principali mercati mondiali del libro, vi è una carenza di lettori. Tra gennaio-ottobre 2024 sono state vendute <strong>1,7 milioni di copie in meno</strong> rispetto all’anno prima. Circa il 30% dei titoli pubblicati non vendono nemmeno una copia.
+        </div>
+    </div>
+
+    <div class="section section-reverse">
+        <img src="img/2.png" alt="Libri" class="image-placeholder" style="width: 229px; height: 339px;">
+        <div class="text-block">
+            <strong>Perché si legge poco?</strong>
+            <ul>
+                <li>La società dedica sempre meno tempo alla lettura;</li>
+                <li>Il costo dei libri è alto rispetto agli stipendi stagnanti;</li>
+                <li>La fiducia nel sistema culturale è bassa.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <img src="img/3.png" alt="Critica" class="image-placeholder" style="width: 535px; height: 321px;">
+        <div class="text-block">
+            Gli esordienti aumentano, ma affrontano un sistema che favorisce i successi immediati alla qualità. La critica letteraria ha poca influenza, indebolendo la capacità di orientare il pubblico oltre le mode del momento.
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
